@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#541d2c">
+<meta name="author" content="Lilian Tesser Facim">
+<title>Presente de Natal 2026 Mayara</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+<button class="sound-toggle" id="soundToggle" type="button" title="Ativar/desativar som de conquista">🔊 Som</button>
+
+<main>
+<section class="panel" id="panel">
+  <div class="kicker">O seu presente de Natal</div>
+  <h1>Amor, o seu presente<br>está te esperando.</h1>
+  <p class="intro">Preparei algo especial e original pensando em você.<br>
+    Embrulhei com muito amor e carinho.<br> Quando estiver pronta, é só abrir.</p>
+
+  <div class="gift-wrap" role="img" aria-label="Caixa de presente vermelha com laço dourado">
+    <div class="gift"><div class="lid"></div><div class="bow"><i></i></div></div>
+    <div class="gift-photos" aria-hidden="true">
+      <img src="img/fotos/foto-1.jpg" alt="">
+      <img src="img/fotos/foto-2.jpg" alt="">
+      <img src="img/fotos/foto-3.jpg" alt="">
+      <img src="img/fotos/foto-4.jpg" alt="">
+    </div>
+    <div class="tag">De: Lilian<br>Para: Mayara</div>
+  </div>
+
+  <button id="openGift" type="button">Abrir meu presente</button>
+  <div class="hint" id="hint">Um pequeno momento só seu.</div>
+
+  <!-- Barra de carregamento (aparece depois de abrir a caixa) -->
+  <div class="loader" id="loader">
+    <div class="lbl"><span>Carregando presente...</span><span id="loadPct">0%</span></div>
+    <div class="track"><div class="fill" id="loadBar"></div></div>
+  </div>
+
+  <!-- A carta é preenchida pelo script.js (edite o texto em script.js) -->
+  <div class="letter" id="letter" title="Toque para ver tudo de uma vez"></div>
+
+  <!-- Ficha de "buff" do presente (aparece logo após a carta, antes do PDF) -->
+  <aside class="buff-card" id="buffCard" aria-label="Ficha do item presenteado">
+    <div class="buff-head">
+      <span class="buff-rarity">Item Lendário</span>
+      <span class="buff-name">Amorasi Ozônio Relax</span>
+    </div>
+    <dl class="buff-stats">
+      <div><dt>Estresse / HP</dt><dd>-90% / +100%</dd></div>
+      <div><dt>Duração</dt><dd>1h30</dd></div>
+      <div><dt>Validade</dt><dd>60 dias</dd></div>
+      <div><dt>Efeito</dt><dd>Imunidade a boletos</dd></div>
+    </dl>
+  </aside>
+
+  <div class="pdf-area" id="pdfArea">
+    <h2>Seu presente: Spa Day - Ozônio Relax</h2>
+    <p>Uma experiência de 1h30 para você relaxar e recarregar as energias. Role as páginas abaixo ou abra em tela cheia.</p>
+    <a class="pdf-open-btn" href="doc/presente-mayara.pdf" target="_blank" rel="noopener">Abrir PDF em tela cheia</a>
+    <div id="pdfStatus" class="pdf-status">Carregando páginas...</div>
+    <div id="pdfViewer" class="pdf-viewer" aria-label="Páginas do presente Ozônio Relax"></div>
+  </div>
+
+  <!-- Botões ficam após o PDF; número e mensagem são definidos em script.js -->
+  <div class="extras" id="extras">
+    <a class="wa-btn" id="waBtn" href="#" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp</a>
+    <button class="dl-btn" id="shareBtn" type="button">Compartilhar voucher</button>
+    <a class="dl-btn" id="dlBtn" href="img/voucher-mayara.jpg" download="voucher-mayara.jpg">Baixar voucher</a>
+  </div>
+
+  <!-- EDITE AQUI: rodapé (dentro do painel, para ficar centralizado) -->
+  <footer>&copy; 2026 Lilian Tesser Facim.</footer>
+</section>
+</main>
+
+<!-- Conquista estilo videogame (aparece após terminar a carta) -->
+<div class="achievement" id="achievement" role="status">
+  <div class="ach-icon" aria-hidden="true">🏆</div>
+  <div>
+    <div class="ach-label">Conquista desbloqueada</div>
+    <div class="ach-title">Relax Máximo</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
